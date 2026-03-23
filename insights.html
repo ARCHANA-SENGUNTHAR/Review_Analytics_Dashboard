@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Insights Dashboard - ReviewAI</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+<aside class="sidebar">
+    <h2 class="logo">ReviewAI</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></a></li>
+        <li><a href="reviews.html"><i class="fa-solid fa-comments"></i><span>Reviews</span></a></li>
+        <li class="active insights-link"><a href="insights.html"><i class="fa-solid fa-brain"></i><span>Insights</span><small>hot</small><span class="pill">9</span></a></li>
+        <li class="products-link"><a href="products.html"><i class="fa-solid fa-box"></i><span>Products</span><span class="pill">24</span></a></li>
+        <li class="alerts-link"><a href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span><span class="pill alert-pill">5</span></a></li>
+        <li><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+    </ul>
+    <div class="sidebar-widget">
+        <p><strong>Smart Spot</strong><br>Detect patterns & trends instantly from multi-source feedback.</p>
+        <div class="sidebar-mini-cards">
+            <div><i class="fa-solid fa-sparkles"></i><span>Trends</span></div>
+            <div><i class="fa-solid fa-chart-line"></i><span>Growth</span></div>
+            <div><i class="fa-solid fa-target"></i><span>Action</span></div>
+        </div>
+    </div>
+</aside>
+
+<div class="main">
+<header class="topbar">
+    <div class="search-box">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search insights, patterns, trends...">
+    </div>
+    <div class="top-icons">
+        <i class="fa-regular fa-bell" title="Notifications"></i>
+        <i class="fa-regular fa-user" title="Profile"></i>
+    </div>
+</header>
+
+<section class="content">
+
+<div class="dashboard-header">
+    <h1>AI-Powered Insights</h1>
+    <p>Deep pattern analysis, emerging trends, and actionable recommendations.</p>
+</div>
+
+<div class="metrics">
+    <div class="metric-card animated">
+        <small>Patterns Found</small>
+        <strong>47</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Trend Score</small>
+        <strong>8.6/10</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Growth Rate</small>
+        <strong>+24%</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Recommendations</small>
+        <strong>12</strong>
+    </div>
+</div>
+
+<div class="grid">
+    <div class="card chart-card">
+        <h3>Sentiment Evolution</h3>
+        <div class="line-chart">
+            <span class="dot dot1"></span>
+            <span class="dot dot2"></span>
+            <span class="dot dot3"></span>
+            <span class="dot dot4"></span>
+            <span class="dot dot5"></span>
+            <div class="chart-line"></div>
+        </div>
+    </div>
+
+    <div class="card chart-card">
+        <h3>Issue Categories</h3>
+        <div class="bar-chart">
+            <div class="bar cat1" style="height: 65%"><small>Delivery</small></div>
+            <div class="bar cat2" style="height: 72%"><small>Quality</small></div>
+            <div class="bar cat3" style="height: 48%"><small>Support</small></div>
+            <div class="bar cat4" style="height: 58%"><small>Packaging</small></div>
+        </div>
+    </div>
+</div>
+
+<div class="card insights-section">
+    <div class="insights-header">
+        <h3>Top Emerging Patterns</h3>
+        <p>Detected from 12,430 reviews analyzed this month.</p>
+    </div>
+    <div class="insights-grid">
+        <div class="insight-card negative">
+            <h4>Delivery Bottleneck</h4>
+            <strong>↑ 32%</strong>
+            <p>Shipping times delayed by 2-3 days. Partner logistics issue.</p>
+        </div>
+        <div class="insight-card negative">
+            <h4>QA Gap</h4>
+            <strong>↑ 18%</strong>
+            <p>Packaging damage complaints spike during monsoon season.</p>
+        </div>
+        <div class="insight-card positive">
+            <h4>Feature Love</h4>
+            <strong>↑ 27%</strong>
+            <p>New dashboard UI appreciated; loyalty increasing.</p>
+        </div>
+        <div class="insight-card negative">
+            <h4>Support Wait Time</h4>
+            <strong>↑ 15%</strong>
+            <p>Response time >2 hours causing frustration.</p>
+        </div>
+        <div class="insight-card positive">
+            <h4>Product Loyalty</h4>
+            <strong>↑ 22%</strong>
+            <p>Repeat customers praise durability & value proposition.</p>
+        </div>
+        <div class="insight-card neutral">
+            <h4>Competitor Mentions</h4>
+            <strong>→ 8%</strong>
+            <p>5% price comparison; positioning well on features.</p>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Recommended Actions</h3>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px;">
+        <div class="action-item">
+            <i class="fa-solid fa-truck"></i>
+            <strong>Logistics</strong>
+            <p>Partner with backup carrier; reduce transit time by 1 day.</p>
+        </div>
+        <div class="action-item">
+            <i class="fa-solid fa-box-open"></i>
+            <strong>Packaging</strong>
+            <p>Upgrade to reinforced boxes; add protective foam layer.</p>
+        </div>
+        <div class="action-item">
+            <i class="fa-solid fa-headset"></i>
+            <strong>Support</strong>
+            <p>Add 2 evening support agents; implement chat bot for FAQs.</p>
+        </div>
+        <div class="action-item">
+            <i class="fa-solid fa-star"></i>
+            <strong>Retention</strong>
+            <p>Launch VIP tier for repeat customers; offer 5% loyalty discount.</p>
+        </div>
+    </div>
+</div>
+
+</section>
+</div>
+</div>
+
+</body>
+</html>

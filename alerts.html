@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Alerts Hub - ReviewAI</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+<aside class="sidebar">
+    <h2 class="logo">ReviewAI</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></a></li>
+        <li><a href="reviews.html"><i class="fa-solid fa-comments"></i><span>Reviews</span></a></li>
+        <li class="insights-link"><a href="insights.html"><i class="fa-solid fa-brain"></i><span>Insights</span><small>hot</small><span class="pill">9</span></a></li>
+        <li class="products-link"><a href="products.html"><i class="fa-solid fa-box"></i><span>Products</span><span class="pill">24</span></a></li>
+        <li class="active alerts-link"><a href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span><span class="pill alert-pill">5</span></a></li>
+        <li><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+    </ul>
+    <div class="sidebar-widget">
+        <p><strong>Alert Control</strong><br>Receive instant notifications on critical feedback spikes & priority issues.</p>
+        <div class="sidebar-mini-cards">
+            <div><i class="fa-solid fa-bell"></i><span>Active</span></div>
+            <div><i class="fa-solid fa-zap"></i><span>Urgent</span></div>
+            <div><i class="fa-solid fa-inbox"></i><span>Archive</span></div>
+        </div>
+    </div>
+</aside>
+
+<div class="main">
+<header class="topbar">
+    <div class="search-box">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search alerts...">
+    </div>
+    <div class="top-icons">
+        <i class="fa-regular fa-bell" title="Notifications"></i>
+        <i class="fa-regular fa-user" title="Profile"></i>
+    </div>
+</header>
+
+<section class="content">
+
+<div class="dashboard-header">
+    <h1>Alert Management</h1>
+    <p>Real-time monitoring of critical feedback signals and priority issues.</p>
+</div>
+
+<div class="metrics">
+    <div class="metric-card animated">
+        <small>Active Alerts</small>
+        <strong>5</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Unresolved</small>
+        <strong>3</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>This Week</small>
+        <strong>18</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Resolved 30d</small>
+        <strong>42</strong>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Critical Priority</h3>
+    <div style="display: grid; grid-template-columns: repeat(1, 1fr); gap: 12px; margin-top: 12px;">
+        <div class="alert-item critical">
+            <div class="alert-header">
+                <span><i class="fa-solid fa-flame"></i> <strong>Negative Review Spike Detected</strong></span>
+                <span class="badge red">CRITICAL</span>
+            </div>
+            <p>32% increase in 1-star reviews in last 24 hours. Product: Premium Blender X-2000.</p>
+            <div class="alert-meta">
+                <span><i class="fa-solid fa-clock"></i> 2 hours ago</span>
+                <span><i class="fa-solid fa-link"></i> Delivery Issues</span>
+                <button class="action-btn">Investigate</button>
+            </div>
+        </div>
+
+        <div class="alert-item critical">
+            <div class="alert-header">
+                <span><i class="fa-solid fa-exclamation-triangle"></i> <strong>Customer Return Rate Surge</strong></span>
+                <span class="badge red">CRITICAL</span>
+            </div>
+            <p>Budget Headphones Basic seeing 18% return requests. Main complaint: poor audio quality.</p>
+            <div class="alert-meta">
+                <span><i class="fa-solid fa-clock"></i> 4 hours ago</span>
+                <span><i class="fa-solid fa-link"></i> Product Quality</span>
+                <button class="action-btn">Review Returns</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>High Priority</h3>
+    <div style="display: grid; grid-template-columns: repeat(1, 1fr); gap: 12px; margin-top: 12px;">
+        <div class="alert-item high">
+            <div class="alert-header">
+                <span><i class="fa-solid fa-warning"></i> <strong>Support Response Time Alert</strong></span>
+                <span class="badge yellow">HIGH</span>
+            </div>
+            <p>Average support ticket response time exceeded 2 hours. 127 pending tickets.</p>
+            <div class="alert-meta">
+                <span><i class="fa-solid fa-clock"></i> 6 hours ago</span>
+                <span><i class="fa-solid fa-link"></i> Support</span>
+                <button class="action-btn">Scale Team</button>
+            </div>
+        </div>
+
+        <div class="alert-item high">
+            <div class="alert-header">
+                <span><i class="fa-solid fa-box-open"></i> <strong>Packaging Damage Complaints</strong></span>
+                <span class="badge yellow">HIGH</span>
+            </div>
+            <p>Packaging damage reports up 15% during monsoon. Recommend reinforced boxes.</p>
+            <div class="alert-meta">
+                <span><i class="fa-solid fa-clock"></i> 8 hours ago</span>
+                <span><i class="fa-solid fa-link"></i> Logistics</span>
+                <button class="action-btn">Logistics Review</button>
+            </div>
+        </div>
+
+        <div class="alert-item high">
+            <div class="alert-header">
+                <span><i class="fa-solid fa-chart-line"></i> <strong>Competitor Price Drop</strong></span>
+                <span class="badge yellow">HIGH</span>
+            </div>
+            <p>Competitor reduced price by 12% on similar products. Customer mentions increasing.</p>
+            <div class="alert-meta">
+                <span><i class="fa-solid fa-clock"></i> 12 hours ago</span>
+                <span><i class="fa-solid fa-link"></i> Competition</span>
+                <button class="action-btn">Review Pricing</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Recent Activity</h3>
+    <div style="display: grid; grid-template-columns: repeat(1, 1fr); gap: 8px; margin-top: 12px;">
+        <div class="activity-item resolved">
+            <span><i class="fa-solid fa-circle-check"></i> <strong>Delivery delay issue resolved</strong></span>
+            <span style="color: #6b7280; font-size: 12px;">2 days ago - Action taken: Partner coordination</span>
+        </div>
+        <div class="activity-item escalated">
+            <span><i class="fa-solid fa-arrow-up"></i> <strong>Product quality concern escalated</strong></span>
+            <span style="color: #6b7280; font-size: 12px;">3 days ago - Escalated to QA team</span>
+        </div>
+        <div class="activity-item resolved">
+            <span><i class="fa-solid fa-circle-check"></i> <strong>Support staffing increased</strong></span>
+            <span style="color: #6b7280; font-size: 12px;">5 days ago - 2 new support agents hired</span>
+        </div>
+        <div class="activity-item acknowledged">
+            <span><i class="fa-solid fa-eye"></i> <strong>Packaging complaint acknowledged</strong></span>
+            <span style="color: #6b7280; font-size: 12px;">1 week ago - Waiting for follow-up</span>
+        </div>
+    </div>
+</div>
+
+</section>
+</div>
+</div>
+
+</body>
+</html>

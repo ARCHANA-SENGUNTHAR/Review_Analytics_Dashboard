@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reviews Hub - ReviewAI</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+<aside class="sidebar">
+    <h2 class="logo">ReviewAI</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></a></li>
+        <li class="active"><a href="reviews.html"><i class="fa-solid fa-comments"></i><span>Reviews</span></a></li>
+        <li class="insights-link"><a href="insights.html"><i class="fa-solid fa-brain"></i><span>Insights</span><small>hot</small><span class="pill">9</span></a></li>
+        <li class="products-link"><a href="products.html"><i class="fa-solid fa-box"></i><span>Products</span><span class="pill">24</span></a></li>
+        <li class="alerts-link"><a href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span><span class="pill alert-pill">5</span></a></li>
+        <li><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+    </ul>
+    <div class="sidebar-widget">
+        <p><strong>Review Pulse</strong><br>Real-time customer feedback stream from all channels.</p>
+        <div class="sidebar-mini-cards">
+            <div><i class="fa-solid fa-comments"></i><span>Live Feed</span></div>
+            <div><i class="fa-solid fa-filter"></i><span>Filter</span></div>
+            <div><i class="fa-solid fa-reply"></i><span>Respond</span></div>
+        </div>
+    </div>
+</aside>
+
+<div class="main">
+<header class="topbar">
+    <div class="search-box">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search reviews by customer, keyword, rating...">
+    </div>
+    <div class="top-icons">
+        <i class="fa-regular fa-bell" title="Notifications"></i>
+        <i class="fa-regular fa-user" title="Profile"></i>
+    </div>
+</header>
+
+<section class="content">
+
+<div class="dashboard-header">
+    <h1>Customer Reviews</h1>
+    <p>Multi-channel feedback aggregation with sentiment analysis and response tracking.</p>
+</div>
+
+<div class="metrics">
+    <div class="metric-card animated">
+        <small>Total Reviews</small>
+        <strong>12,430</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Avg Rating</small>
+        <strong>4.2</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Unanswered</small>
+        <strong>234</strong>
+    </div>
+    <div class="metric-card animated">
+        <small>Response Rate</small>
+        <strong>87%</strong>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Recent Reviews</h3>
+    <div style="display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px;">
+        <div class="review-item positive">
+            <div class="review-header">
+                <span><strong>Sarah Chen</strong> <small>2 hours ago</small></span>
+                <span class="badge green">5★</span>
+            </div>
+            <p><strong>Premium Blender X-2000</strong></p>
+            <p class="review-text">"Absolutely fantastic blender! Blends smoothly, quiet operation, and cleanup is a breeze. Best purchase I've made this year. Highly recommend!"</p>
+            <div class="review-meta">
+                <span><i class="fa-solid fa-thumbs-up"></i> 245 helpful</span>
+                <button class="action-btn-sm">Reply</button>
+            </div>
+        </div>
+
+        <div class="review-item negative">
+            <div class="review-header">
+                <span><strong>John Martinez</strong> <small>5 hours ago</small></span>
+                <span class="badge red">2★</span>
+            </div>
+            <p><strong>Budget Headphones Basic</strong></p>
+            <p class="review-text">"Disappointed with the audio quality. Crackling sound even at low volume. Customer support was unresponsive. Not worth the price."</p>
+            <div class="review-meta">
+                <span><i class="fa-solid fa-flag"></i> 89 unhelpful</span>
+                <button class="action-btn-sm priority">Respond Priority</button>
+            </div>
+        </div>
+
+        <div class="review-item positive">
+            <div class="review-header">
+                <span><strong>Emma Wilson</strong> <small>8 hours ago</small></span>
+                <span class="badge green">4★</span>
+            </div>
+            <p><strong>Wireless Earbuds Pro</strong></p>
+            <p class="review-text">"Great sound quality and battery life. The only minor issue is the fit for smaller ears, but overall excellent product."</p>
+            <div class="review-meta">
+                <span><i class="fa-solid fa-thumbs-up"></i> 156 helpful</span>
+                <button class="action-btn-sm">Reply</button>
+            </div>
+        </div>
+
+        <div class="review-item neutral">
+            <div class="review-header">
+                <span><strong>Alex Kumar</strong> <small>1 day ago</small></span>
+                <span class="badge yellow">3★</span>
+            </div>
+            <p><strong>Phone Case Classic</strong></p>
+            <p class="review-text">"Decent protection but fits a bit loose. Color faded after 3 months of use. Expected better durability for the price."</p>
+            <div class="review-meta">
+                <span><i class="fa-solid fa-question"></i> Awaiting response</span>
+                <button class="action-btn-sm">Reply</button>
+            </div>
+        </div>
+
+        <div class="review-item positive">
+            <div class="review-header">
+                <span><strong>Lisa Thompson</strong> <small>2 days ago</small></span>
+                <span class="badge green">5★</span>
+            </div>
+            <p><strong>Smart Watch Elite</strong></p>
+            <p class="review-text">"Outstanding tracking accuracy and sleek design. Battery lasts over a week. Seamless integration with my phone. Highly satisfied!"</p>
+            <div class="review-meta">
+                <span><i class="fa-solid fa-thumbs-up"></i> 378 helpful</span>
+                <button class="action-btn-sm">Reply</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="grid">
+    <div class="card chart-card">
+        <h3>Sentiment Distribution</h3>
+        <div class="bar-chart">
+            <div class="bar cat4" style="height: 68%"><small>Positive</small></div>
+            <div class="bar cat1" style="height: 20%"><small>Neutral</small></div>
+            <div class="bar cat3" style="height: 12%"><small>Negative</small></div>
+        </div>
+    </div>
+
+    <div class="card chart-card">
+        <h3>Rating Breakdown</h3>
+        <div class="bar-chart">
+            <div class="bar cat4" style="height: 45%"><small>5★</small></div>
+            <div class="bar cat2" style="height: 32%"><small>4★</small></div>
+            <div class="bar cat1" style="height: 15%"><small>3★</small></div>
+        </div>
+    </div>
+</div>
+
+</section>
+</div>
+</div>
+
+</body>
+</html>

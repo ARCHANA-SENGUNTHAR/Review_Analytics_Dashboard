@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Settings & Preferences - ReviewAI</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+<aside class="sidebar">
+    <h2 class="logo">ReviewAI</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></a></li>
+        <li><a href="reviews.html"><i class="fa-solid fa-comments"></i><span>Reviews</span></a></li>
+        <li class="insights-link"><a href="insights.html"><i class="fa-solid fa-brain"></i><span>Insights</span><small>hot</small><span class="pill">9</span></a></li>
+        <li class="products-link"><a href="products.html"><i class="fa-solid fa-box"></i><span>Products</span><span class="pill">24</span></a></li>
+        <li class="alerts-link"><a href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span><span class="pill alert-pill">5</span></a></li>
+        <li class="active"><a href="settings.html"><i class="fa-solid fa-gear"></i><span>Settings</span></a></li>
+    </ul>
+    <div class="sidebar-widget">
+        <p><strong>Workspace</strong><br>Manage account, integrations, and notification preferences.</p>
+        <div class="sidebar-mini-cards">
+            <div><i class="fa-solid fa-lock"></i><span>Security</span></div>
+            <div><i class="fa-solid fa-bell"></i><span>Alerts</span></div>
+            <div><i class="fa-solid fa-link"></i><span>API</span></div>
+        </div>
+    </div>
+</aside>
+
+<div class="main">
+<header class="topbar">
+    <div class="search-box">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search settings...">
+    </div>
+    <div class="top-icons">
+        <i class="fa-regular fa-bell" title="Notifications"></i>
+        <i class="fa-regular fa-user" title="Profile"></i>
+    </div>
+</header>
+
+<section class="content">
+
+<div class="dashboard-header">
+    <h1>Settings & Preferences</h1>
+    <p>Manage your account, integrations, security, and notification preferences.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: 250px 1fr; gap: 20px;">
+    <div class="settings-sidebar">
+        <div class="settings-menu">
+            <div class="settings-item active">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span>
+            </div>
+            <div class="settings-item">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span>
+            </div>
+            <div class="settings-item">
+                <i class="fa-solid fa-lock"></i>
+                <span>Security</span>
+            </div>
+            <div class="settings-item">
+                <i class="fa-solid fa-plug"></i>
+                <span>Integrations</span>
+            </div>
+            <div class="settings-item">
+                <i class="fa-solid fa-key"></i>
+                <span>API Keys</span>
+            </div>
+            <div class="settings-item">
+                <i class="fa-solid fa-users"></i>
+                <span>Team</span>
+            </div>
+            <div class="settings-item">
+                <i class="fa-solid fa-receipt"></i>
+                <span>Billing</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="settings-content">
+        <div class="settings-card">
+            <h3><i class="fa-solid fa-user"></i> Profile Settings</h3>
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" value="Alex Johnson">
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" value="alex@reviewai.com">
+            </div>
+            <div class="form-group">
+                <label>Company</label>
+                <input type="text" placeholder="Enter company name" value="Tech Retail Inc">
+            </div>
+            <div class="form-group">
+                <label>Role</label>
+                <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                    <option>Product Manager</option>
+                    <option>Marketing Lead</option>
+                    <option>Analytics Manager</option>
+                </select>
+            </div>
+            <button class="primary-btn"><i class="fa-solid fa-save"></i> Save Changes</button>
+        </div>
+
+        <div class="settings-card">
+            <h3><i class="fa-solid fa-bell"></i> Notification Preferences</h3>
+            <div class="toggle-group">
+                <div class="toggle-item">
+                    <span><strong>Critical Alerts</strong><br><small>Receive urgent notifications</small></span>
+                    <input type="checkbox" checked class="toggle-switch">
+                </div>
+                <div class="toggle-item">
+                    <span><strong>Daily Digest</strong><br><small>Summary email each morning</small></span>
+                    <input type="checkbox" checked class="toggle-switch">
+                </div>
+                <div class="toggle-item">
+                    <span><strong>Review Highlights</strong><br><small>Top positive/negative reviews</small></span>
+                    <input type="checkbox" class="toggle-switch">
+                </div>
+                <div class="toggle-item">
+                    <span><strong>Product Launches</strong><br><small>Feedback signals on new products</small></span>
+                    <input type="checkbox" checked class="toggle-switch">
+                </div>
+            </div>
+            <button class="primary-btn"><i class="fa-solid fa-check"></i> Update Preferences</button>
+        </div>
+
+        <div class="settings-card">
+            <h3><i class="fa-solid fa-lock"></i> Security Settings</h3>
+            <div class="security-option">
+                <div>
+                    <strong>Two-Factor Authentication</strong>
+                    <p>Protect your account with 2FA</p>
+                </div>
+                <span class="badge green">Enabled</span>
+            </div>
+            <div class="security-option">
+                <div>
+                    <strong>Change Password</strong>
+                    <p>Update your password regularly</p>
+                </div>
+                <button class="action-btn-sm">Change</button>
+            </div>
+            <div class="security-option">
+                <div>
+                    <strong>Active Sessions</strong>
+                    <p>3 devices logged in</p>
+                </div>
+                <button class="action-btn-sm">Manage</button>
+            </div>
+            <div class="security-option">
+                <div>
+                    <strong>Login Activity</strong>
+                    <p>View recent login attempts</p>
+                </div>
+                <button class="action-btn-sm">View Log</button>
+            </div>
+        </div>
+
+        <div class="settings-card">
+            <h3><i class="fa-solid fa-plug"></i> Connected Integrations</h3>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px;">
+                <div class="integration-card connected">
+                    <i class="fa-brands fa-slack"></i>
+                    <strong>Slack</strong>
+                    <small>Connected</small>
+                    <button class="action-btn-sm">Disconnect</button>
+                </div>
+                <div class="integration-card connected">
+                    <i class="fa-brands fa-github"></i>
+                    <strong>GitHub</strong>
+                    <small>Connected</small>
+                    <button class="action-btn-sm">Disconnect</button>
+                </div>
+                <div class="integration-card">
+                    <i class="fa-brands fa-google"></i>
+                    <strong>Google Analytics</strong>
+                    <small>Not connected</small>
+                    <button class="action-btn-sm">Connect</button>
+                </div>
+                <div class="integration-card">
+                    <i class="fa-brands fa-shopify"></i>
+                    <strong>Shopify</strong>
+                    <small>Not connected</small>
+                    <button class="action-btn-sm">Connect</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="settings-card danger">
+            <h3><i class="fa-solid fa-triangle-exclamation"></i> Danger Zone</h3>
+            <p style="color: #64748b; margin-bottom: 12px;">Irreversible actions - proceed with caution.</p>
+            <button class="danger-btn"><i class="fa-solid fa-trash"></i> Delete Account</button>
+        </div>
+    </div>
+</div>
+
+</section>
+</div>
+</div>
+
+</body>
+</html>
